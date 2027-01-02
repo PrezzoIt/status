@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1096,
-    "timeDay": 2338,
-    "timeWeek": 2288,
-    "timeMonth": 1939,
-    "timeYear": 1154,
+    "time": 1097,
+    "timeDay": 1566,
+    "timeWeek": 2249,
+    "timeMonth": 1945,
+    "timeYear": 1156,
     "dailyMinutesDown": {}
   },
   {
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/prodotti.prezzo.it.ico",
     "slug": "prodotti",
     "status": "down",
-    "uptime": "32.59%",
+    "uptime": "32.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 302,
+      "2027-01-02": 276,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -397,8 +398,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   }
 ]
